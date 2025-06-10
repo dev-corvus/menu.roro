@@ -1,0 +1,14 @@
+trabalhar com reset.css é uma prática comum para garantir que todos os navegadores renderizem os elementos HTML de forma consistente. O reset.css redefine as margens, preenchimentos e outros estilos padrão dos elementos HTML.
+um seletor universal (*) é frequentemente usado para aplicar estilos a todos os elementos. Aqui está um exemplo básico de reset.css:
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box; /* Define o modelo de caixa para incluir bordas e preenchimentos no cálculo da largura e altura dos elementos */
+  width: 100%; /* Define a largura de todos os elementos para 100% do seu contêiner pai */
+  height: auto; /* Define a altura de todos os elementos para auto, permitindo que eles se ajustem ao conteúdo */  
+} 
+
+ul {
+    list-style: none; /* Remove os marcadores de lista padrão */
+}
+/* existem muitos resets prontos na internet, como o Normalize.css, que é uma alternativa popular ao reset.css. O Normalize.css não remove todos os estilos, mas os normaliza para um padrão mais consistente entre os navegadores. */

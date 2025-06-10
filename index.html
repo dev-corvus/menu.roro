@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Menu EVS RoRo</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+    rel="stylesheet" />
+
+  <link rel="stylesheet" href="./src/css/reset.css" />
+  <link rel="stylesheet" href="./src/css/estilos.css" />
+  <link rel="stylesheet" href="./src/css/responsivo.css" />
+  <link rel="icon" href="./src/imagens/evsroro_logo_ofc_noback.png" type="image/png" />
+
+</head>
+
+<body>
+  <header class="cabecalho">
+    <img src="./src/imagens/evsroro_logo_ofc_noback.png" alt="Logo RoRo" />
+  </header>
+  <main class="container">
+
+    <h1 class="comidinhasH1">comidinhas</h1>
+
+    <div class="filtros">
+      <div class="categorias-comidinhas">
+        <label for="categoria">categoria</label>
+        <select id="categoria" class="categoria">
+          <option value="">selecione aqui</option>
+          <option value="simples">simples</option>
+          <option value="gourmet">gourmet</option>
+          <option value="snacks">lanches/bebidas</option>
+        </select>
+      </div>
+
+      <div class="preco-comidinhas">
+        <label for="preco">preço máximo (R$)</label>
+        <input type="text" id="preco" class="preco" placeholder="ex: 25" />
+      </div>
+      <button class="btn-filtro">aplicar filtros</button>
+    </div>
+
+    <ul class="comidinhas">
+
+      <li class="comidinha" data-categoria="simples" data-preco="27">
+        <img src="./src/imagens/shakes simples/simples_doce.jpg" alt="doce" />
+        <div class="informacoes">
+          <h2 class="nome">doce de leite</h2>
+          <div class="descricao-wrapper">
+            <span class="descricao">borda baunilha shake de doce de leite</span>
+            <span class="categoria">simples</span>
+          </div>
+          <span class="preco">R$ 27,00</span>
+          <a href="http:/wa.me/5511997669300?text=Olá, quero o shake de doce de leite!" class="btn-comprar"
+            target="_blank">eu quero!</a>
+        </div>
+      </li>
+
+      <li class="comidinha" data-categoria="gourmet" data-preco="40">
+        <img src="./src/imagens/shakes gourmet/chokito_silvestre.jpg" alt="chokito_silvestre" />
+        <div class="informacoes">  
+          <h2 class="nome">chokito silvestre</h2>
+          <span class="descricao">borda doce de leite + crunch trufado baunilha shake de morango mesclado com calda de
+            uva</span>
+          <span class="categoria">gourmet</span>
+          <span class="preco">R$ 40,00</span>
+          <a href="http:/wa.me/5511997669300?text=Olá, quero o shake chokito silvestre!" class="btn-comprar"
+            target="_blank">eu quero!</a>
+        </div>
+      </li>
+
+      <li class="comidinha" data-categoria="gourmet" data-preco="47">
+        <img src="./src/imagens/shakes gourmet/floresta_negra.jpg" alt="floresta_negra" />
+        <div class="informacoes">
+          <h2 class="nome">floresta negra</h2>
+          <span class="descricao">borda chocolate sensation + crunch shake morango + colágeno frutas vermelhas mesclado
+            com calda de uva e trufado baunilha 47,00</span>
+          <span class="categoria">gourmet</span>
+          <span class="preco">R$ 47,00</span>
+          <a href="http:/wa.me/5511997669300?text=Olá, quero o shake floresta negra!" class="btn-comprar"
+            target="_blank">eu quero!</a>
+        </div>
+      </li>
+      <li class="comidinha" data-categoria="gourmet" data-preco="34">
+        <img src="./src/imagens/shakes gourmet/bonno_de_morango.jpg" alt="bonno_de_morango" />
+        <div class="informacoes">
+          <h2 class="nome">bonno de morango</h2>
+          <span class="descricao">borda morango com crunch shake doce de leite mesclado morango cremoso</span>
+          <span class="categoria">gourmet</span>
+          <span class="preco">R$ 34,00</span>
+          <a href="http:/wa.me/5511997669300?text=Olá, quero o shake bonno de morango!" class="btn-comprar"
+            target="_blank">eu quero!</a>
+        </div>
+      </li>
+      <li class="comidinha" data-categoria="gourmet" data-preco="35">
+        <img src="./src/imagens/shakes gourmet/danoninho_da_beleza.jpg" alt="danoninho_da_beleza" />
+        <div class="informacoes">
+          <h2 class="nome">danoniho da beleza</h2>
+          <span class="descricao">borda morango cremoso shake de morango + baunilha + beauty drink colágeno verisol e
+            trufado morango</span>
+          <span class="categoria">gourmet</span>
+          <span class="preco">R$ 35,00</span>
+          <a href="http:/wa.me/5511997669300?text=Olá, quero o shake danoninho da beleza!" class="btn-comprar"
+            target="_blank">eu quero!</a>
+        </div>
+      </li>
+      <li class="comidinha" data-categoria="gourmet" data-preco="30">
+        <img src="./src/imagens/shakes gourmet/herba_ferrero.jpg" alt="herba_ferrero" />
+        <div class="informacoes">
+          <h2 class="nome">herba ferrero</h2>
+          <span class="descricao">borda chocolate com amendoim granulado shake doce de leite mesclado com
+            chocolate</span>
+          <span class="categoria">gourmet</span>
+          <span class="preco">R$ 30,00</span>
+          <a href="http:/wa.me/5511997669300?text=Olá, quero o shake herba ferrero!" class="btn-comprar"
+            target="_blank">eu quero!</a>
+        </div>
+      </li>
+      <li class="comidinha" data-categoria="gourmet" data-preco="31">
+        <img src="./src/imagens/shakes gourmet/raffaelo.jpg" alt="raffaelo" />
+        <div class="informacoes">
+          <h2 class="nome">raffaelo</h2>
+          <span class="descricao">borda baunilha coberto com coco shake de baunilha com coco + waffle de
+            chocolate</span>
+          <span class="categoria">gourmet</span>
+          <span class="preco">R$ 31,00</span>
+          <a href="http:/wa.me/5511997669300?text=Olá, quero o shake raffaelo!" class="btn-comprar" target="_blank">eu
+            quero!</a>
+        </div>
+      </li>
+    </ul>
+  </main>
+  <footer class="rodape">@2025 - todos os direitos reservados
+    <br> feito com <span class="emoji">♡</span> por <a href="https://github.com/dev-corvus" target="_blank">dev-corvus</a>
+  </footer>
+  <script src="./src/js/index.js"></script>
+</body>
+
+</html>
