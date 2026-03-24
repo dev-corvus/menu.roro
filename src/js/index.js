@@ -1,49 +1,49 @@
-console.log('JS carregado');
- /*
-  O que precisamos fazer? - Quando o usuário clicar no botão "Aplicar filtros", vamos filtrar as comidinhas baseado na categoria e no preço máximo selecionados
-    OBJETIVO 1 - Criar a funcionalidade de filtrar as comidinhas
-        passo 1 - pegar o botao de aplicar filtros do HTML e mandar pro JS
-        passo 2 - escutar o clique no botão de aplicar filtros
-        passo 3 - pegar os valores dos campos de categoria e preço
-        passo 4 - para cada comidinha, verificar se ela deve ser mostrada ou escondida baseado nos filtros que a pessoa digitou
-*/
+document.addEventListener("DOMContentLoaded", function () {
+  console.log("JS carregado");
 
-// passo 1 - pegar o botao de aplicar filtros do HTML e mandar pro JS
-const botaoFiltrar = document.querySelector(".btn-filtro");
-
-// Ao carregar a página, remova as classes mostrar/esconder de todos os itens
-document.querySelectorAll('.comidinha').forEach(function(comidinha) {
-  comidinha.classList.remove('mostrar', 'esconder');
-});
-
-// passo 2 - escutar o clique no botão de aplicar filtros
-botaoFiltrar.addEventListener("click", function () {
-  const categoriaSelecionada = document.querySelector("#categoria").value.trim().toLowerCase();
-  const precoMaximoSelecionado = document.querySelector("#preco").value.trim();
-
+  const botaoFiltrar = document.querySelector(".button");
+  const selectCategoria = document.querySelector("#categoria");
   const comidinhas = document.querySelectorAll(".comidinha");
+  const mensagem = document.querySelector("#sem-resultados");
 
-  comidinhas.forEach(function (comidinha) {
-    const categoriaComidinha = comidinha.dataset.categoria.trim().toLowerCase();
-    const precoComidinha = parseFloat(comidinha.dataset.preco);
+  function limparEstados() {
+    comidinhas.forEach(function (comidinha) {
+      comidinha.classList.remove("mostrar", "esconder");
+    });
+    if (mensagem) {
+      mensagem.classList.add("esconder");
+    }
+  }
 
-    let mostrarComidinha = true;
+  function aplicarFiltro() {
+    const categoriaSelecionada = (selectCategoria?.value || "").trim().toLowerCase();
 
-    // Filtro de categoria
-    if (categoriaSelecionada && categoriaSelecionada !== categoriaComidinha) {
-      mostrarComidinha = false;
+    let algumVisivel = false;
+
+    comidinhas.forEach(function (comidinha) {
+      const categoriaComidinha = (comidinha.dataset.categoria || "").trim().toLowerCase();
+      const atendeCategoria = !categoriaSelecionada || categoriaSelecionada === categoriaComidinha;
+
+      if (atendeCategoria) {
+        comidinha.classList.remove("esconder");
+        algumVisivel = true;
+      } else {
+        comidinha.classList.add("esconder");
+      }
+    });
+    
+    if (mensagem) {
+      mensagem.classList.toggle("esconder", algumVisivel);
     }
 
-    // Filtro de preço
-    const precoMaximo = parseFloat(precoMaximoSelecionado.replace(',', '.'));
-    if (precoMaximoSelecionado && !isNaN(precoMaximo) && precoComidinha > precoMaximo) {
-      mostrarComidinha = false;
-    }
+    console.log("Filtro aplicado", { categoriaSelecionada, algumVisivel });
+  }
 
-    if (mostrarComidinha) {
-      comidinha.classList.remove("esconder");
-    } else {
-      comidinha.classList.add("esconder");
-    }
-  });
+  if (!botaoFiltrar || !selectCategoria || comidinhas.length === 0) {
+    console.error("JS (filtro) não encontrado: ", { botaoFiltrar, selectCategoria, comidinhas: comidinhas.length });
+    return;
+  }
+
+  limparEstados();
+  botaoFiltrar.addEventListener("click", aplicarFiltro);
 });
