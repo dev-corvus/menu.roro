@@ -18,35 +18,25 @@ document.querySelectorAll('.comidinha').forEach(function(comidinha) {
 
 // passo 2 - escutar o clique no botão de aplicar filtros
 botaoFiltrar.addEventListener("click", function () {
-  console.log('Botão de filtro clicado');
-  // passo 3 - pegar os valores dos campos de categoria e preço
-  const categoriaSelecionada = document.querySelector("#categoria").value;
-  const precoMaximoSelecionado = document.querySelector("#preco").value;
+  const categoriaSelecionada = document.querySelector("#categoria").value.trim().toLowerCase();
+  const precoMaximoSelecionado = document.querySelector("#preco").value.trim();
 
-  // passo 4 - para cada comidinha, verificar se ela deve ser mostrada ou escondida baseado nos filtros que a pessoa digitou
   const comidinhas = document.querySelectorAll(".comidinha");
 
   comidinhas.forEach(function (comidinha) {
-    const categoriaComidinha = comidinha.dataset.categoria;
-    const precoComidinha = comidinha.dataset.preco;
+    const categoriaComidinha = comidinha.dataset.categoria.trim().toLowerCase();
+    const precoComidinha = parseFloat(comidinha.dataset.preco);
 
     let mostrarComidinha = true;
 
-    const temFiltroDeCategoria = categoriaSelecionada !== "";
-
-    const comidinhaNaoBateComFiltroDeCategoria =
-      categoriaSelecionada.toLowerCase() !== categoriaComidinha.toLowerCase();
-
-    if (temFiltroDeCategoria && comidinhaNaoBateComFiltroDeCategoria) {
+    // Filtro de categoria
+    if (categoriaSelecionada && categoriaSelecionada !== categoriaComidinha) {
       mostrarComidinha = false;
     }
 
-    const temFiltroDePreco = precoMaximoSelecionado !== "";
-    
-    const comidinhaNaoBateComFiltroDePrecoMaximo =
-      parseFloat(precoComidinha) > parseFloat(precoMaximoSelecionado);
-
-    if (temFiltroDePreco && comidinhaNaoBateComFiltroDePrecoMaximo) {
+    // Filtro de preço
+    const precoMaximo = parseFloat(precoMaximoSelecionado.replace(',', '.'));
+    if (precoMaximoSelecionado && !isNaN(precoMaximo) && precoComidinha > precoMaximo) {
       mostrarComidinha = false;
     }
 

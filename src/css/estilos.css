@@ -1,134 +1,128 @@
 body{
-    background-color: #f0f0f0;
+    background-color: #FCDABB;
     font-family: "Roboto", sans-serif;
-    /* margin: 0; */
-    /* padding: 20px; */
+    margin-inline: auto;
+    margin-top: 0;
+    margin-bottom: 0;
 }
 
-.cabecalho {
-    background-color: #596e5c;
-    display: flex; /* Flexbox para centralizar o conteúdo */
-    justify-content: center; /* Centraliza horizontalmente */
-    padding: 10px 0; /* Espaçamento interno */
-    margin-bottom: 10px; /* Espaçamento abaixo do cabeçalho */
-    text-align: center;
-    height: 80px; /* Altura do cabeçalho */
-}
-
-.container{
-    background-color: #f0f0f0;
-    max-width: 1170px;
+/* .container {
+    background-color: #FCDABB;
+    padding: 40px;
+    max-width: 1200px;
     margin: 0 auto;
-}
+}    
 
 .container .comidinhasH1 {
-    color:rgb(120, 95, 69); /* Cor do texto */
+    color:rgb(120, 95, 69);
     font-size: 24px;
     font-weight: 500;
-    margin-bottom: 32px; /* Espaçamento abaixo do título */
-    line-height: 32px; /* Altura da linha para melhor legibilidade */
-    letter-spacing: 2px; /* Espaçamento entre letras */
-    /* display: flex; /* Flexbox para os produtos */
-    /*flex-wrap: wrap; /* Permite que os produtos se ajustem em várias linhas */
-    /*gap: 20px; Espaçamento entre os produtos */
+    margin-bottom: 32px;
+    line-height: 32px;
+    letter-spacing: 2px;
 }
 
 .container .filtros {
-    display: flex; /* Flexbox para os filtros */
-    justify-content: space-between; /* Espaço entre os filtros */
-    margin-bottom: 32px; /* Espaçamento abaixo dos filtros */
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 32px;
     flex-wrap: wrap;
 }
 
-
-/* -------- seletor multiplo -------- */
 .container .categorias-comidinhas, .container .preco-comidinhas {
     display: flex;
-    flex-direction: column; /* Cada filtro ocupa o mesmo espaço */
-    width: 40%; /* Largura total do filtro */
+    width: 40%;
 }
 
 .container  label {
     letter-spacing: 2px;
-    margin-bottom: 10px; /* Espaçamento abaixo do rótulo */
-    font-weight: 500; /* Negrito para os rótulos */
+    margin-bottom: 10px;
+    font-weight: 500;
     color: #785f45;
 }   
 
 .container .categorias-comidinhas select, .container .preco-comidinhas input {
-    padding: 16px 13px; /* Espaçamento interno */
-    border: 1.5px solid rgb(157, 140, 122); /* Borda cinza clara */
+    padding: 16px 13px;
+    border: 1.5px solid rgb(157, 140, 122);
     border-radius: 16px;
-    background-color: #;
-    color: #785f45; /* Cor do texto */
+    background-color: #FEF2E7;
+    color: #785f45;
     height: 52px;
-    font-size: 15px; /* Tamanho da fonte */
+    font-size: 15px;
     box-sizing: border-box;
 }
 
-/* -------- pseudo classes -------- */
 .container select:focus, .container input:focus, .container select:focus-visible, .container input:focus-visible {
-    outline: none; /* Remove o contorno padrão */
-    border-color: #785f45; /* Cor da borda ao focar */
-    box-shadow: 0 0 5px #785f45; /* Sombra suave ao focar */
+    outline: none;
+    border-color: #785f45;
+    box-shadow: 0 0 5px #785f45;
 }
 
 .container select .categoria {
-    apperance: none; /* Remove o estilo padrão (do) do select*/
-    background: url(../imagens/seta-para-baixo.png) 95% center no-repeat; /* Adiciona a seta personalizada */
+    apperance: none;
+    background: url(../imagens/seta-para-baixo.png) 95% center no-repeat;
 }  
 
 .container .filtros .btn-filtro {
     background-color: #785f45;
-    color: rgb(219, 218, 214);
-    /* padding: 16px 32px; */
+    color: #FEF2E7;
     border: none;
     border-radius: 16px;
-    cursor: pointer; /* Cursor de ponteiro ao passar o mouse */
+    cursor: pointer;
     font-size: 15px;
     height: 52px;
     width: 177px;
     font-weight: 500;
-    align-self: end; /* Alinha o botão aos boxes dos outros filtros */
+    align-self: end;
     letter-spacing: 2px;
-    transition: 0.3s ease; /* Transição suave para a cor de fundo */
+    transition: 0.3s ease;
 }
 
 .container .filtros .btn-filtro:hover {
-    background-color: #5a4b3c; /* Cor de fundo ao passar o mouse */
-}
+    background-color: #5a4b3c;
+} */
 
-.container .comidinhas{ 
-    display: flex;
-    flex-wrap: wrap;
-    gap: 32px;
-    margin-top: 32px;
+.container .comidinhas{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr); 
+    gap: 1rem;
 }
 
 .container .comidinhas .comidinha {
-    max-width: 200px; /* Largura máxima de cada produto */
     box-shadow: 0 0 11px rgb(141, 135, 129);
+    background-color: #FEF2E7;
     border-radius: 20px;
-    display: flex;
-    flex-direction: column;
-    display: flex;
-    flex-direction: column;
-    max-height: 600px;
+    text-align: center;
+
+    grid-column: span 2;
+    gap: 1rem
+    display: grid;
+    grid-template-columns: subgrid;
+    grid-template-rows: min-content 1fr;
+    grid-row: 1 / 4;
 }
 
 .container .comidinha img {
-    width: 100%;
-    object-fit: cover;
+    max-width: 250px;
+    max-height: 400px;
+    display: block;
     border-top-left-radius: 20px;
-    border-top-right-radius: 20px;    display: block;
-    margin: 0;
-    max-height: 250px;
+    border-top-right-radius: 20px;
 }
 
-.container .comidinha .informacoes{
+.container .comidinha .informacoes .btn-comprar {
+    color: #FEF2E7;
+    background-color:rgb(106, 152, 133);
+    font-size: 15px;
+    padding: 8px;
+    border-radius: 6px;
+    letter-spacing: 2px;
+    text-align: center;
+    text-decoration: none;
+}
+
+/*.container .comidinha .informacoes{
     display: flex;
-    flex-direction: column;
-    flex-grow: 1; 
     gap: 10px;
     padding: 20px;
     border-bottom-left-radius: 20px;
@@ -136,45 +130,44 @@ body{
 }
 
 .container .comidinha .informacoes .nome {
-    font-size: 15px; /* Tamanho da fonte do título */
-    font-weight: 700; /* Negrito para o título */
-    color: #785f45; /* Cor do título */
+    font-size: 15px;
+    font-weight: 700;
+    color: #785f45;
 }
 
 .container .comidinha .informacoes .categoria {
-    color: #785f45; /* Cor da descrição */
+    color: #785f45;
     font-weight: 700;
 }
 .container .comidinha .informacoes .preco {
-    color:rgb(106, 152, 133); /* Cor da descrição */
-    font-size: 15px; /* Tamanho da fonte da descrição */
-    letter-spacing: 2px; /* Espaçamento entre letras */
+    color:rgb(106, 152, 133);
+    font-size: 15px;
+    letter-spacing: 2px;
     font-weight: 800;
     margin-top: auto;
 }
 
-.container .comidinha .informacoes .btn-comprar {
-    color: white;
-    background-color:rgb(106, 152, 133); /* Cor da descrição */
-    font-size: 15px; /* Tamanho da fonte da descrição */
-    padding: 8px;
-    border-radius: 6px;
-    letter-spacing: 2px;
-    text-align: center;
-    text-decoration: none; /* Remove o sublinhado do link */
-    margin-top: auto; /* Espaçamento abaixo da descrição */
-}
-
 .container .comidinha .informacoes .btn-comprar:hover {
-    background-color:rgb(60, 90, 67); /* Cor de fundo ao passar o mouse */
+    background-color:rgb(60, 90, 67);
+} */
+
+.cabecalho {
+    background-color: #596e5c;
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    padding: 10px 0;
+    height: 60px;
 }
 
 .rodape {
     background-color: #596e5c;
     color: white;
-    text-align: center; /* Centraliza o texto do rodapé */
-    padding: 10px 0; /* Espaçamento interno do rodapé */
-    margin-top: 20px; /* Espaçamento acima do rodapé */
+    text-align: center;
+    justify-content: center;
+    padding: 10px 10px;
+    height: 30px;
+    font-size: 10px;
 }	
 
 .esconder{
