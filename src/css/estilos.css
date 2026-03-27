@@ -1,4 +1,29 @@
 .esconder { display: none !important; }
 
+#productModal {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: rgba(0, 0, 0, 0.45);
+  padding: 15rem;
+}
+
+#productModal .bg-card {
+  max-height: calc(100vh - 2rem);
+  overflow-y: auto;
+}
+
+#productModal img {
+  display: block;
+  aspect-ratio: 4 / 5;
+}
+
+#productModal .p-4 {
+  padding: 0.75rem;
+}
+
 /* Tailwind is now handling the theme and layout. */
 

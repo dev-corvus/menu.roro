@@ -32,9 +32,10 @@
         <label for="categoria" class="text-sm tracking-wide font-medium text-accent">categoria</label>
         <select id="categoria" class="w-full rounded-xl border border-[#9d8c7a] bg-card px-4 py-3 text-[#785f45] focus:outline-none focus:border-accent focus:ring-2 focus:ring-accent/40">
           <option value="">selecione aqui</option>
-          <option value="simples">simples</option>
-          <option value="gourmet">gourmet</option>
+          <option value="simples">shake simples</option>
+          <option value="gourmet">shake gourmet</option>
           <option value="snacks">snacks</option>
+          <option value="bebidas">bebidas</option>
         </select>
       </div>
 
@@ -45,9 +46,8 @@
       ops nenhum item encontrado nesta categoria.
     </div>
   </div>
-
+    <!-- <label for="simples" class="text-sm tracking-wide font-medium text-accent">shake simples</label> -->
     <ul class="comidinhas grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
-
       <li class="comidinha bg-card rounded-2xl shadow-xl overflow-hidden border border-[#e8d8c7]" data-categoria="simples" data-preco="27">
         <img src="./src/imagens/shakes simples/simples_doce.jpg" alt="doce" class="aspect-[4/5] w-full object-cover" />
         <div class="informacoes p-4 flex flex-col gap-2">
@@ -57,10 +57,10 @@
             <span class="categoria inline-block bg-[#f0e3d5] px-2 py-1 rounded-lg text-xs font-semibold">simples</span>
           </div>
           <span class="preco text-[#6a9885] text-md font-black">R$ 27,00</span>
-          <a href="http:/wa.me/5511997669300?text=Olá, quero o shake de doce de leite!" class="btn-comprar mt-2 inline-block bg-btn hover:bg-btnHover text-card text-sm font-semibold px-4 py-2 rounded-lg">eu quero!</a>
         </div>
       </li>
 
+    <!-- <label for="gourmet" class="text-sm tracking-wide font-medium text-accent">shake gourmet</label> -->
       <li class="comidinha bg-card rounded-2xl shadow-xl overflow-hidden border border-[#e8d8c7]" data-categoria="gourmet" data-preco="40">
         <img src="./src/imagens/shakes gourmet/chokito_silvestre.jpg" alt="chokito_silvestre" class="aspect-[4/5] w-full object-cover" />
         <div class="informacoes p-4 flex flex-col gap-2">
@@ -70,7 +70,6 @@
             <span class="categoria inline-block bg-[#f0e3d5] px-2 py-1 rounded-lg text-xs font-semibold">gourmet</span>
           </div>
           <span class="preco text-[#6a9885] text-md font-black">R$ 40,00</span>
-          <a href="http:/wa.me/5511997669300?text=Olá, quero o shake chokito silvestre!" class="btn-comprar mt-2 inline-block bg-btn hover:bg-btnHover text-card text-sm font-semibold px-4 py-2 rounded-lg">eu quero!</a>
         </div>
       </li>
 
@@ -83,7 +82,6 @@
             <span class="categoria inline-block bg-[#f0e3d5] px-2 py-1 rounded-lg text-xs font-semibold">gourmet</span>
           </div>
           <span class="preco text-[#6a9885] text-md font-black">R$ 47,00</span>
-          <a href="http:/wa.me/5511997669300?text=Olá, quero o shake floresta negra!" class="btn-comprar mt-2 inline-block bg-btn hover:bg-btnHover text-card text-sm font-semibold px-4 py-2 rounded-lg">eu quero!</a>
         </div>
       </li>
 
@@ -96,7 +94,6 @@
             <span class="categoria inline-block bg-[#f0e3d5] px-2 py-1 rounded-lg text-xs font-semibold">gourmet</span>
           </div>
           <span class="preco text-[#6a9885] text-md font-black">R$ 34,00</span>
-          <a href="http:/wa.me/5511997669300?text=Olá, quero o shake bonno de morango!" class="btn-comprar mt-2 inline-block bg-btn hover:bg-btnHover text-card text-sm font-semibold px-4 py-2 rounded-lg">eu quero!</a>
         </div>
       </li>
 
@@ -110,7 +107,6 @@
             <span class="categoria inline-block bg-[#f0e3d5] px-2 py-1 rounded-lg text-xs font-semibold">gourmet</span>
           </div>
           <span class="preco text-[#6a9885] text-md font-black">R$ 35,00</span>
-          <a href="http:/wa.me/5511997669300?text=Olá, quero o shake danoninho da beleza!" class="btn-comprar mt-2 inline-block bg-btn hover:bg-btnHover text-card text-sm font-semibold px-4 py-2 rounded-lg">eu quero!</a>
         </div>
       </li>
 
@@ -124,7 +120,6 @@
             <span class="categoria inline-block bg-[#f0e3d5] px-2 py-1 rounded-lg text-xs font-semibold">gourmet</span>
           </div>
           <span class="preco text-[#6a9885] text-md font-black">R$ 30,00</span>
-          <a href="http:/wa.me/5511997669300?text=Olá, quero o shake herba ferrero!" class="btn-comprar mt-2 inline-block bg-btn hover:bg-btnHover text-card text-sm font-semibold px-4 py-2 rounded-lg">eu quero!</a>
         </div>
       </li>
 
@@ -138,10 +133,59 @@
             <span class="categoria inline-block bg-[#f0e3d5] px-2 py-1 rounded-lg text-xs font-semibold">gourmet</span>
           </div>
           <span class="preco text-[#6a9885] text-md font-black">R$ 31,00</span>
-          <a href="http:/wa.me/5511997669300?text=Olá, quero o shake raffaelo!" class="btn-comprar mt-2 inline-block bg-btn hover:bg-btnHover text-card text-sm font-semibold px-4 py-2 rounded-lg">eu quero!</a>
+        </div>
+      </li>
+      
+    <!-- <label for="bebidas" class="text-sm tracking-wide font-medium text-accent">bebidas</label> -->
+      <li class="comidinha bg-card rounded-2xl shadow-xl overflow-hidden border border-[#e8d8c7]" data-categoria="bebidas" data-preco="10">
+        <img src="./src/imagens/lanches-bebidas/chas.jpeg" alt="chás" class="aspect-[4/5] w-full object-cover" />
+        <div class="informacoes p-4 flex flex-col gap-2">
+          <h2 class="nome text-lg font-semibold text-[#785f45]">chazitos</h2>
+          <div class="descricao-wrapper text-sm text-[#785f45]">
+            <p class="descricao mb-1">chá 1 & chá 2</p>
+            <span class="categoria inline-block bg-[#f0e3d5] px-2 py-1 rounded-lg text-xs font-semibold">bebidas</span>
+          </div>
+          <span class="preco text-[#6a9885] text-md font-black">R$ 10,00</span>
         </div>
       </li>
   </main>
+
+  <!-- Modal de detalhes do produto -->
+  <div id="productModal" class="esconder fixed inset-0 z-0 flex items-center justify-center bg-black/50 p-4">
+    <div class="bg-card rounded-xl shadow-2xl max-w-sm w-full overflow-hidden">
+      <div class="flex justify-between items-center border-b border-[#e8d8c7] p-4 bg-[#f8eee0]">
+        <h3 id="modalTitle" class="text-lg font-bold"></h3>
+        <button id="modalClose" class="text-[#785f45] hover:text-[#5a4b3c] text-xl font-bold" aria-label="Fechar">×</button>
+      </div>
+      <img id="modalImage" src="" alt="" class="w-full h-32 object-cover" />
+      <div class="p-4 space-y-2">
+        <p id="modalPrice" class="text-lg font-black text-[#6a9885]"></p>
+        <p id="modalDescription" class="text-sm text-[#785f45]"></p>
+        
+        <p class="withMeal flex flex-col gap-2">
+            <label for="chas" class="flex items-center gap-2">
+              <input type="checkbox" id="chas" name="chas" value="agreed" checked>
+              chás
+            </label>
+            <label for="fibra" class="flex items-center gap-2">
+              <input type="checkbox" id="fibra" name="fibra" value="agreed">
+              fibra
+            </label>
+            <label for="crunch" class="flex items-center gap-2">
+              <input type="checkbox" id="crunch" name="crunch" value="agreed">
+              crunch
+            </label>
+            <label for="barrinha" class="flex items-center gap-2">
+              <input type="checkbox" id="barrinha" name="barrinha" value="agreed">
+              barrinha
+            </label>
+        </p>
+
+        <a id="modalOrderLink" href="#" target="_blank" class="inline-block mt-2 bg-btn hover:bg-btnHover text-card text-sm font-semibold px-4 py-2 rounded-lg">eu quero!</a>
+      </div>
+    </div>
+  </div>
+
   <footer class="bg-header text-white text-center py-3 mt-auto w-full">
     @2025 todos os direitos reservados
     <br/> feito com <span class="emoji">♡</span> por <a href="https://github.com/dev-corvus" target="_blank" class="underline">dev-corvus</a>
